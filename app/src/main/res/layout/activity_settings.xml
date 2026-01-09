@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Enable fraud / spam detection"/>
+
+            <Switch
+                android:id="@+id/switchSms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/optDarkMode"
+            style="@style/SettingsItem"
+            android:text="Dark Mode"/>
+
+        <TextView
+            android:id="@+id/optPermission"
+            style="@style/SettingsItem"
+            android:text="Permissions"/>
+
+        <TextView
+            android:id="@+id/optLanguage"
+            style="@style/SettingsItem"
+            android:text="App Language"/>
+
+        <TextView
+            android:id="@+id/optWeekly"
+            style="@style/SettingsItem"
+            android:text="Weekly Fraud List"/>
+
+        <TextView
+            android:id="@+id/optMonthly"
+            style="@style/SettingsItem"
+            android:text="Monthly Fraud List"/>
+
+        <TextView
+            android:id="@+id/optAbout"
+            style="@style/SettingsItem"
+            android:text="About Us"/>
+
+        <TextView
+            android:id="@+id/optLogout"
+            style="@style/SettingsItem"
+            android:text="Logout"
+            android:textColor="#D32F2F"/>
+
+
+    </LinearLayout>
+</ScrollView>
